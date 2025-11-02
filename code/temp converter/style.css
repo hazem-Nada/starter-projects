@@ -1,0 +1,39 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: hsl(0, 0%, 95%);
+    text-align: center;
+    padding: 50px;
+}
+
+h1{
+    color: hsl(240, 100%, 58%);
+}
+form{
+    background-color: hsl(0, 0%, 100%);
+    max-width: 350px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px hsla(0, 0%, 0%, 0.3);
+}
+input, select, button{
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid hsl(0, 0%, 80%);
+    border-radius: 5px;
+    font-size: 16px;
+}
+button{
+    background-color: hsl(240, 100%, 58%);
+    color: hsl(0, 0%, 100%);
+    border: none;
+    cursor: pointer;
+}
+button:hover{
+    background-color: hsl(240, 100%, 48%);
+}
+.result{
+    margin-top: 20px;
+    font-size: 18px;
+    color: hsl(120, 100%, 25%);
+}
